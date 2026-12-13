@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101820">
+  <title>TACONAZO — Filtro AR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Taconazo inicio">TACONAZO<span>®</span></a>
+      <span class="live"><i></i> EXPERIENCIA AR</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">TU CÁMARA. OTRA IDENTIDAD.</p>
+      <h1>Conviértete en<br><span>el Taconazo.</span></h1>
+      <p class="description">Mueve la cabeza. El personaje te seguirá.</p>
+    </section>
+
+    <section class="camera-card" aria-label="Vista de cámara">
+      <div class="camera-stage" id="cameraStage">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <div class="camera-placeholder" id="placeholder">
+          <div class="face-icon">◉</div>
+          <strong>Tu transformación empieza aquí</strong>
+          <span>Activa la cámara para probar el seguimiento facial.</span>
+        </div>
+        <div class="tracking-pill" id="trackingPill"><i></i><span id="trackingText">ESPERANDO CÁMARA</span></div>
+        <button class="flip-button" id="flipButton" type="button" aria-label="Cambiar cámara" hidden>↻</button>
+      </div>
+      <div class="camera-actions">
+        <button class="primary-button" id="startButton" type="button">ABRIR CÁMARA <span>→</span></button>
+        <p id="status" role="status">Necesitas permitir el acceso a la cámara.</p>
+      </div>
+    </section>
+
+    <section class="steps">
+      <div><b>01</b><span>Detectamos tu rostro</span></div>
+      <div><b>02</b><span>Seguimos tus movimientos</span></div>
+      <div><b>03</b><span>Preparamos la transformación 3D</span></div>
+    </section>
+
+    <footer>HECHO PARA MOVERSE CONTIGO <span>🌮</span></footer>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
